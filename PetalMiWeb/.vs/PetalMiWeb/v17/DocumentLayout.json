@@ -1,0 +1,630 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\PetalMiWeb.csproj|c:\\users\\atase\\onedrive\\masa\u00FCst\u00FC\\petalmiweb\\cse355bys\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\PetalMiWeb.csproj|solutionrelative:cse355bys\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\PetalMiWeb.csproj|c:\\users\\atase\\onedrive\\masa\u00FCst\u00FC\\petalmiweb\\cse355bys\\customerpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\PetalMiWeb.csproj|solutionrelative:cse355bys\\customerpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\customerpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\customerpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\editproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\editproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\editproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\editproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\addproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\addproduct.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\addproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\addproduct.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\default.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\department.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\department.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\adduser.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\adduser.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\edituser.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\edituser.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\edituser.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\edituser.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\customerpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\customerpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\orderconfirmation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\orderconfirmation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\productmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\productmanagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\productmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\productmanagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\floriststaffpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\floriststaffpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\floriststaffpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\floriststaffpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\floristpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\floristpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\floristpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\floristpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\orderdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\orderdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\orderdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\orderdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\orderconfirmation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\orderconfirmation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\template.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\template.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\template.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\template.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\template.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\template.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\adduser.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\adduser.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\deliverydriverpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\deliverydriverpage.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\deliverydriverpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\deliverydriverpage.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\deliveryorderdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\deliveryorderdetails.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\deliveryorderdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\deliveryorderdetails.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\orderdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\orderdetails.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\cse355bys\\student.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{09650DE8-14CD-4D5B-8763-26B1B94EA12C}|CSE355BYS\\CSE355BYS.csproj|solutionrelative:cse355bys\\student.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "default.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\default.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\default.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\default.aspx",
+              "RelativeToolTip": "CSE355BYS\\default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T18:25:50.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerPage.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\CustomerPage.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\CustomerPage.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\CustomerPage.aspx",
+              "RelativeToolTip": "CSE355BYS\\CustomerPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T18:25:43.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerPage.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\CustomerPage.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\CustomerPage.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\CustomerPage.aspx",
+              "RelativeToolTip": "CSE355BYS\\CustomerPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-02T23:40:27.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\CustomerPage.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\CustomerPage.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\CustomerPage.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\CustomerPage.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T23:40:29.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditUser.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditUser.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\EditUser.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditUser.aspx",
+              "RelativeToolTip": "CSE355BYS\\EditUser.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T13:49:14.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditUser.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditUser.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\EditUser.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditUser.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\EditUser.aspx.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAA2wP4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T13:49:28.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "default.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\default.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\default.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\default.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\default.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T23:23:09.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddUser.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddUser.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\AddUser.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddUser.aspx",
+              "RelativeToolTip": "CSE355BYS\\AddUser.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T13:43:59.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddProduct.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddProduct.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\AddProduct.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddProduct.aspx",
+              "RelativeToolTip": "CSE355BYS\\AddProduct.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T14:53:01.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "department.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\department.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\department.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\department.aspx",
+              "RelativeToolTip": "CSE355BYS\\department.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-03T08:51:50.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddProduct.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddProduct.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\AddProduct.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddProduct.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\AddProduct.aspx.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T14:53:33.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\Register.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\Register.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\Register.aspx.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAiwHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T00:21:55.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\Register.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\Register.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\Register.aspx",
+              "RelativeToolTip": "CSE355BYS\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-03T00:20:59.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderConfirmation.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderConfirmation.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\OrderConfirmation.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderConfirmation.aspx",
+              "RelativeToolTip": "CSE355BYS\\OrderConfirmation.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-02T23:48:22.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DBConnection.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DBConnection.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\DBConnection.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DBConnection.cs",
+              "RelativeToolTip": "CSE355BYS\\DBConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T16:58:01.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FloristStaffPage.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristStaffPage.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\FloristStaffPage.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristStaffPage.aspx",
+              "RelativeToolTip": "CSE355BYS\\FloristStaffPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T13:07:23.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FloristStaffPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristStaffPage.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\FloristStaffPage.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristStaffPage.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\FloristStaffPage.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T13:07:26.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FloristPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristPage.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\FloristPage.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristPage.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\FloristPage.aspx.cs",
+              "ViewState": "AgIAAIEBAAAAAAAAAAAiwKgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T23:18:32.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FloristPage.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristPage.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\FloristPage.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\FloristPage.aspx",
+              "RelativeToolTip": "CSE355BYS\\FloristPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-02T23:18:22.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\ProductManagement.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\ProductManagement.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\ProductManagement.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\ProductManagement.aspx.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAASwGUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T14:40:58.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductManagement.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\ProductManagement.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\ProductManagement.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\ProductManagement.aspx",
+              "RelativeToolTip": "CSE355BYS\\ProductManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T14:40:33.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderDetails.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\OrderDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderDetails.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\OrderDetails.aspx.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAiwEsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T08:50:38.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "OrderDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderDetails.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\OrderDetails.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderDetails.aspx",
+              "RelativeToolTip": "CSE355BYS\\OrderDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-02T23:23:04.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderConfirmation.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderConfirmation.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\OrderConfirmation.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderConfirmation.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\OrderConfirmation.aspx.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAiwKcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T23:48:33.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditProduct.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditProduct.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\EditProduct.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditProduct.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\EditProduct.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T14:53:49.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditProduct.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditProduct.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\EditProduct.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\EditProduct.aspx",
+              "RelativeToolTip": "CSE355BYS\\EditProduct.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T14:53:11.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\Web.config",
+              "RelativeDocumentMoniker": "CSE355BYS\\Web.config",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\Web.config",
+              "RelativeToolTip": "CSE355BYS\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-01-04T14:08:36.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "template.Master.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\template.Master.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\template.Master.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\template.Master.cs",
+              "RelativeToolTip": "CSE355BYS\\template.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T14:44:37.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "template.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\template.Master.designer.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\template.Master.designer.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\template.Master.designer.cs",
+              "RelativeToolTip": "CSE355BYS\\template.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T14:44:44.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "template.Master",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\template.Master",
+              "RelativeDocumentMoniker": "CSE355BYS\\template.Master",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\template.Master",
+              "RelativeToolTip": "CSE355BYS\\template.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-02T23:53:03.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddUser.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddUser.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\AddUser.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\AddUser.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\AddUser.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T13:44:14.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DeliveryOrderDetails.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryOrderDetails.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\DeliveryOrderDetails.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryOrderDetails.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\DeliveryOrderDetails.aspx.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAiwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T12:23:37.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DeliveryDriverPage.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryDriverPage.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\DeliveryDriverPage.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryDriverPage.aspx",
+              "RelativeToolTip": "CSE355BYS\\DeliveryDriverPage.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-02T23:53:14.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DeliveryDriverPage.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryDriverPage.aspx.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\DeliveryDriverPage.aspx.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryDriverPage.aspx.cs",
+              "RelativeToolTip": "CSE355BYS\\DeliveryDriverPage.aspx.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAiwM8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T12:10:29.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeliveryOrderDetails.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryOrderDetails.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\DeliveryOrderDetails.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\DeliveryOrderDetails.aspx",
+              "RelativeToolTip": "CSE355BYS\\DeliveryOrderDetails.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-04T12:23:16.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "default.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\default.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\default.aspx.designer.cs",
+              "RelativeToolTip": "CSE355BYS\\default.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T10:40:57.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "student.aspx",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\student.aspx",
+              "RelativeDocumentMoniker": "CSE355BYS\\student.aspx",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\student.aspx",
+              "RelativeToolTip": "CSE355BYS\\student.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-01-03T08:52:38.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderDetails.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderDetails.aspx.designer.cs",
+              "RelativeDocumentMoniker": "CSE355BYS\\OrderDetails.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\atase\\OneDrive\\Masa\u00FCst\u00FC\\PetalMiWeb\\CSE355BYS\\OrderDetails.aspx.designer.cs",
+              "RelativeToolTip": "CSE355BYS\\OrderDetails.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-04T10:23:29.199Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
